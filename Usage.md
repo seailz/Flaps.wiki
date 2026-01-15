@@ -7,7 +7,7 @@ For versions `1.21.5`, `1.21.6`, `1.21.7`, `1.21.8`, `1.21.9`, and `1.21.10`, yo
 
 For versions `1.21.11` and `26.1`, use the [`1.21.11`](https://github.com/seailz/Flaps/tree/master/resourcepack/1.21.11) resource pack.
 
-Either add this to your `.minecraft` folder or set it as the default resource pack on your server. Note that some modded clients, notably **Lunar Client** and those which use Sodium either do not support or partially support Flaps shaders, which could lead to visual bugs. You should not offer the resource pack or disable effects for users running on these versions.
+Either add this to your `.minecraft` folder or set it as the default resource pack on your server. Note that some modded clients, notably those which use Sodium either do not support or partially support Flaps shaders, which could lead to visual bugs. You should not offer the resource pack or disable effects for users running on these versions.
 
 # API
 To start enabling effects on clients, grab an instance of the `Flaps` class using `Flaps.getInstance()`. A few preset effects are included in the `FlapsEffect` class so you can experiment, including:
