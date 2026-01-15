@@ -19,4 +19,6 @@ https://github.com/user-attachments/assets/5a02b76d-5fa1-49e9-8a17-aa0664a038f1
 ### Roll effect when using Elytra
 A recreation, without mods, of the [legacy console edition effect](https://www.youtube.com/watch?v=4TVhD3RRQrc) where you'd tilt slightly when turning with an Elytra.
 
+Code is available here: https://github.com/seailz/Flaps/tree/master/examples/ElytraGlide
+
 https://github.com/user-attachments/assets/0d0d9f63-1c1d-4267-a8c0-44cce7879b1e
